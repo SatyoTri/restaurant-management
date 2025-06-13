@@ -1,0 +1,22 @@
+{
+  "name": "restaurant",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SatyoTri/restaurant-management.git"
+  },
+  "author": "Satyo Tri Hanggoro",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SatyoTri/restaurant-management/issues"
+  },
+  "homepage": "https://github.com/SatyoTri/restaurant-management#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
